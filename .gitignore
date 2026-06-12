@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Obsidian — ignore workspace state (machine-specific), track config
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Claude local settings (machine-specific)
+.claude/settings.local.json
+
+# Environment variables
+.env
+# .env.example is intentionally tracked
+
+# Generated outputs (keep folder via .gitkeep)
+lesson-modules/3-nano-banana/outputs/*
+!lesson-modules/3-nano-banana/outputs/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Node (if any tooling is added later)
+node_modules/
